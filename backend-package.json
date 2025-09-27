@@ -1,0 +1,21 @@
+{
+  "name": "ai-placement-mentor-backend",
+  "version": "1.0.0",
+  "description": "Backend API for AI Placement Mentor coding practice feature",
+  "main": "backend-setup.js",
+  "scripts": {
+    "start": "node backend-setup.js",
+    "dev": "nodemon backend-setup.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["coding", "practice", "placement", "mentor", "api"],
+  "author": "AI Placement Mentor",
+  "license": "MIT"
+}

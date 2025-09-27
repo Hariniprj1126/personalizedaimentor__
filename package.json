@@ -1,0 +1,29 @@
+{
+  "name": "ai-placement-mentor-ai-mentor-backend",
+  "version": "1.0.0",
+  "description": "Backend API for AI Placement Mentor AI mentor feature",
+  "main": "ai-mentor-backend-setup.js",
+  "scripts": {
+    "start": "node ai-mentor-backend-setup.js",
+    "dev": "nodemon ai-mentor-backend-setup.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.2.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mongoose": "^7.8.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "ai",
+    "mentor",
+    "chat",
+    "placement",
+    "mentor",
+    "api"
+  ],
+  "author": "AI Placement Mentor",
+  "license": "MIT"
+}
